@@ -91,24 +91,24 @@
 <table align="center" width="100%" border="0" cellspacing="0" cellpadding="10">
   <tr>
     <td width="33%" valign="top" align="center">
-      <h3>📄 Resume Screener</h3>
-      <p>NLP resume–job matching system using <b>TF-IDF</b> &amp; <b>cosine similarity</b>, deployed as a <b>Flask</b> app returning ranked results in under 3 seconds.</p>
+      <h3>💼 NexHire</h3>
+      <p><b>NLP Resume–Job Matching System.</b> Built with <b>TF-IDF</b> vectorization &amp; <b>cosine similarity</b>, deployed as a <b>Flask</b> web app that returns ranked match results in under 3 seconds.</p>
       <a href="https://resume-screener-8lri.onrender.com/">
-        <img src="https://img.shields.io/badge/Live%20Demo-E53935?style=for-the-badge&logo=render&logoColor=white" alt="Resume Screener Demo" />
+        <img src="https://img.shields.io/badge/Live%20Demo-E53935?style=for-the-badge&logo=render&logoColor=white" alt="NexHire Demo" />
       </a>
     </td>
     <td width="33%" valign="top" align="center">
       <h3>🚗 TRACKNOVA</h3>
-      <p>City-wide vehicle tracking &amp; traffic analytics platform (<b>SIH 2026</b>) using <b>YOLOv8</b> and <b>ANPR</b> with real-time dashboards.</p>
+      <p><b>Vehicle Tracking &amp; Traffic Analytics (SIH 2026).</b> Computer vision platform for city-wide vehicle tracking using <b>YOLOv8</b> object detection and <b>ANPR</b>, with real-time traffic analytics dashboards.</p>
       <a href="https://vishnuprasath2406.github.io/Tracknova/">
         <img src="https://img.shields.io/badge/Live%20Demo-B71C1C?style=for-the-badge&logo=github&logoColor=white" alt="TRACKNOVA Demo" />
       </a>
     </td>
     <td width="33%" valign="top" align="center">
-      <h3>🧩 RAG Chunker</h3>
-      <p>RAG ingestion tool that splits PDFs into overlapping, page-tagged chunks with configurable size, a boundary timeline and <b>JSON export</b>.</p>
+      <h3>📑 PaperTrail</h3>
+      <p><b>Document Ingestion Tool.</b> A <b>RAG</b> ingestion tool that splits PDF text page by page into overlapping, page-tagged chunks with configurable size and overlap, a chunk-boundary timeline, and <b>JSON export</b> ready for embedding.</p>
       <a href="https://vishnuprasath2406.github.io/RAG-CHUNKER/">
-        <img src="https://img.shields.io/badge/Live%20Demo-E53935?style=for-the-badge&logo=github&logoColor=white" alt="RAG Chunker Demo" />
+        <img src="https://img.shields.io/badge/Live%20Demo-E53935?style=for-the-badge&logo=github&logoColor=white" alt="PaperTrail Demo" />
       </a>
     </td>
   </tr>
