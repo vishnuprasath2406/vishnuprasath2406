@@ -1,8 +1,8 @@
 <!-- ===================== BANNER (Light / Dark) ===================== -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=220&section=header&text=&fontSize=0&animation=fadeIn">
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,18&height=220&section=header&text=&fontSize=0&animation=fadeIn">
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=B71C1C&height=220&section=header&text=&fontSize=0&animation=fadeIn">
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=B71C1C&height=220&section=header&text=&fontSize=0&animation=fadeIn">
     <img alt="Banner" src="https://capsule-render.vercel.app/api?type=waving&color=B71C1C&height=220&section=header&text=&fontSize=0&animation=fadeIn" width="100%">
   </picture>
 </div>
@@ -57,7 +57,7 @@
       </p>
     </td>
     <td width="35%" align="center" valign="middle">
-      <img src="assets/photo.jpg" alt="Vishnu Prasath S" width="100%" style="border-radius:20px;" />
+      <img src="https://raw.githubusercontent.com/vishnuprasath2406/vishnuprasath2406/main/photo.jpg" alt="Vishnu Prasath S" width="100%" />
     </td>
   </tr>
 </table>
@@ -133,13 +133,14 @@
 <h2 align="center">📊 GitHub Stats 📊</h2>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vishnuprasath2406&theme=transparent&ring=E53935&fire=FF1744&currStreakLabel=FFFFFF&currStreakNum=E53935&sideLabels=FFFFFF&sideNums=E53935&dates=FFFFFF&hide_border=true&background=00000000" alt="GitHub Streak" height="170" />
+  <img src="https://streak-stats.demolab.com/?user=vishnuprasath2406&theme=transparent&ring=E53935&fire=FF1744&currStreakLabel=FFFFFF&currStreakNum=E53935&sideLabels=FFFFFF&sideNums=E53935&dates=FFFFFF&hide_border=true" alt="GitHub Streak" height="170" />
 </div>
 
 <br>
 
+<!-- ===================== CONTRIBUTION CHART ===================== -->
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vishnuprasath2406&bg_color=00000000&color=FFFFFF&line=E53935&point=FFFFFF&area=true&area_color=E53935&title_color=E53935&hide_border=true&radius=10" alt="Activity Graph" width="100%" />
+  <img src="https://ghchart.rshah.org/E53935/vishnuprasath2406" alt="Contribution Chart" width="100%" />
 </div>
 
 <br>
@@ -179,8 +180,9 @@
           env:
             GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-  3. Go to Actions tab → run "Generate Snake" once.
-  4. The "output" branch will host the generated SVGs used below.
+  3. Settings → Actions → General → Workflow permissions → Read and write.
+  4. Go to Actions tab → run "Generate Snake" once.
+  5. The "output" branch will host the generated SVGs used below.
 -->
 
 <div align="center">
