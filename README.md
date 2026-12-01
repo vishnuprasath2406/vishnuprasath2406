@@ -15,7 +15,7 @@
 <!-- ===================== TYPING SVG ===================== -->
 <div align="center">
   <a href="https://github.com/vishnuprasath2406">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+profile+%E2%9C%A8;[Your+Role+/+Title];Building+things+I+love+%F0%9F%92%BB;Always+learning%2C+always+growing+%F0%9F%8C%B8" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student+%F0%9F%8E%93;AI+%2F+ML+Enthusiast+%F0%9F%A4%96;Python+%E2%80%A2+NLP+%E2%80%A2+Computer+Vision+%F0%9F%91%81%EF%B8%8F;Building+RAG+%26+ML+Projects+%F0%9F%92%BB;Always+learning%2C+always+growing+%F0%9F%8C%B8" alt="Typing SVG" />
   </a>
 </div>
 
@@ -41,21 +41,23 @@
   <tr>
     <td width="65%" valign="middle">
       <p>
-        👨‍💻 I'm <b>[VISHNU PRASATH S]</b>, a passionate <b>[YOUR ROLE / PROFESSION]</b> based in <b>[YOUR CITY, COUNTRY]</b>.
+        👨‍💻 I'm <b>VISHNU PRASATH S</b>, a <b>Computer Science Engineering student</b> (B.E., graduating <b>2027</b>) at <b>Adhiparasakthi Engineering College</b>, based in <b>Chennai, India</b>.
       </p>
       <p>
-        🔭 Currently working on <b>[CURRENT PROJECT]</b><br>
-        🌱 Currently learning <b>[TECH / SKILL]</b><br>
-        🤝 Open to collaborating on <b>[TOPIC / PROJECT TYPE]</b><br>
-        💬 Ask me about <b>[TOPIC 1, TOPIC 2, TOPIC 3]</b><br>
-        ⚡ Fun fact: <b>[YOUR FUN FACT]</b>
+        🔭 Currently building <b>NLP, computer vision and RAG-based projects</b><br>
+        🧑‍💻 Former <b>AI Intern</b> at <b>Novalis Infotech</b> – trained &amp; evaluated 3 supervised ML models<br>
+        🌱 Currently learning <b>Generative AI, LLMs &amp; RAG pipelines</b><br>
+        🤝 Open to collaborating on <b>AI / ML and web-based projects</b><br>
+        💬 Ask me about <b>Python, Machine Learning, NLP, YOLOv8</b><br>
+        🎯 Seeking a <b>College Intern – Technical</b> role<br>
+        📸 Outside code: <b>Cooking, Biking, Hiking &amp; Photography</b>
       </p>
       <p>
-        🌸 <i>"[YOUR FAVORITE QUOTE OR MOTTO]"</i>
+        🌸 <i>"Quick learner, team player, always building."</i>
       </p>
     </td>
     <td width="35%" align="center" valign="middle">
-      <img src="https://via.placeholder.com/300x300.png?text=Your+Image+/+GIF" alt="About me image" width="100%" style="border-radius:20px;" />
+      <img src="assets/photo.jpg" alt="Vishnu Prasath S" width="100%" style="border-radius:20px;" />
     </td>
   </tr>
 </table>
@@ -67,8 +69,62 @@
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,python,java,cpp,git,github,mysql,mongodb,docker,linux,vscode,figma&perline=9&theme=dark" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=py,c,mysql,flask,git,github,aws,linux,vscode&perline=9&theme=dark" alt="Tech Stack" />
   </a>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/scikit--learn-FF69B4?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/YOLOv8-F8BBD0?style=for-the-badge&logoColor=black" alt="YOLOv8" />
+  <img src="https://img.shields.io/badge/NLP-EF93C4?style=for-the-badge&logoColor=white" alt="NLP" />
+  <img src="https://img.shields.io/badge/RAG-FF69B4?style=for-the-badge&logoColor=white" alt="RAG" />
+  <img src="https://img.shields.io/badge/Generative%20AI-F8BBD0?style=for-the-badge&logoColor=black" alt="Generative AI" />
+</div>
+
+<br>
+
+<!-- ===================== FEATURED PROJECTS ===================== -->
+<h2 align="center">🚀 Featured Projects 🚀</h2>
+
+<table align="center" width="100%" border="0" cellspacing="0" cellpadding="10">
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <h3>📄 Resume Screener</h3>
+      <p>NLP resume–job matching system using <b>TF-IDF</b> &amp; <b>cosine similarity</b>, deployed as a <b>Flask</b> app returning ranked results in under 3 seconds.</p>
+      <a href="https://resume-screener-8lri.onrender.com/">
+        <img src="https://img.shields.io/badge/Live%20Demo-FF69B4?style=for-the-badge&logo=render&logoColor=white" alt="Resume Screener Demo" />
+      </a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <h3>🚗 TRACKNOVA</h3>
+      <p>City-wide vehicle tracking &amp; traffic analytics platform (<b>SIH 2026</b>) using <b>YOLOv8</b> and <b>ANPR</b> with real-time dashboards.</p>
+      <a href="https://vishnuprasath2406.github.io/Tracknova/">
+        <img src="https://img.shields.io/badge/Live%20Demo-F8BBD0?style=for-the-badge&logo=github&logoColor=black" alt="TRACKNOVA Demo" />
+      </a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <h3>🧩 RAG Chunker</h3>
+      <p>RAG ingestion tool that splits PDFs into overlapping, page-tagged chunks with configurable size, a boundary timeline and <b>JSON export</b>.</p>
+      <a href="https://vishnuprasath2406.github.io/RAG-CHUNKER/">
+        <img src="https://img.shields.io/badge/Live%20Demo-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="RAG Chunker Demo" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<!-- ===================== CERTIFICATIONS ===================== -->
+<h2 align="center">🎓 Certifications 🎓</h2>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/IBM-Getting%20Started%20with%20AI-FF69B4?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM" />
+  <img src="https://img.shields.io/badge/AWS%20Academy-Cloud%20Foundations-F8BBD0?style=for-the-badge&logo=amazonaws&logoColor=black" alt="AWS Cloud Foundations" />
+  <br>
+  <img src="https://img.shields.io/badge/AWS%20Academy-Generative%20AI%20Foundations-EF93C4?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS GenAI" />
+  <img src="https://img.shields.io/badge/Infosys%20Springboard-Machine%20Learning%20with%20Python-FF69B4?style=for-the-badge&logo=infosys&logoColor=white" alt="Infosys Springboard" />
 </div>
 
 <br>
@@ -141,10 +197,13 @@
 <h2 align="center">🌐 Let's Connect 🌐</h2>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/vishnu2406/">
+  <a href="https://www.linkedin.com/in/Vishnu2406">
     <img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:[Vishnusuresh2406@gmail.com]">
+  <a href="https://github.com/vishnuprasath2406">
+    <img src="https://img.shields.io/badge/GitHub-F8BBD0?style=for-the-badge&logo=github&logoColor=black" alt="GitHub" />
+  </a>
+  <a href="mailto:vishnusuresh2406@gmail.com">
     <img src="https://img.shields.io/badge/Email-EF93C4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
