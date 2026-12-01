@@ -3,19 +3,19 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=220&section=header&text=&fontSize=0&animation=fadeIn">
     <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,18&height=220&section=header&text=&fontSize=0&animation=fadeIn">
-    <img alt="Banner" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,18&height=220&section=header&text=&fontSize=0&animation=fadeIn" width="100%">
+    <img alt="Banner" src="https://capsule-render.vercel.app/api?type=waving&color=B71C1C&height=220&section=header&text=&fontSize=0&animation=fadeIn" width="100%">
   </picture>
 </div>
 
 <!-- ===================== TITLE ===================== -->
 <h1 align="center">
-  Hey there, I'm <span style="color:#FF69B4;">VISHNU PRASATH S</span> 👋
+  Hey there, I'm <span style="color:#E53935;">VISHNU PRASATH S</span> 👋
 </h1>
 
 <!-- ===================== TYPING SVG ===================== -->
 <div align="center">
   <a href="https://github.com/vishnuprasath2406">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student+%F0%9F%8E%93;AI+%2F+ML+Enthusiast+%F0%9F%A4%96;Python+%E2%80%A2+NLP+%E2%80%A2+Computer+Vision+%F0%9F%91%81%EF%B8%8F;Building+RAG+%26+ML+Projects+%F0%9F%92%BB;Always+learning%2C+always+growing+%F0%9F%8C%B8" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=E53935&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student+%F0%9F%8E%93;AI+%2F+ML+Enthusiast+%F0%9F%A4%96;Python+%E2%80%A2+NLP+%E2%80%A2+Computer+Vision+%F0%9F%91%81%EF%B8%8F;Building+RAG+%26+ML+Projects+%F0%9F%92%BB;Always+learning%2C+always+growing+%E2%9D%A4%EF%B8%8F" alt="Typing SVG" />
   </a>
 </div>
 
@@ -24,12 +24,12 @@
 <!-- ===================== BADGES ===================== -->
 <div align="center">
   <a href="https://github.com/vishnuprasath2406?tab=followers">
-    <img src="https://img.shields.io/github/followers/vishnuprasath2406?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a2e&color=FF69B4" alt="Followers" />
+    <img src="https://img.shields.io/github/followers/vishnuprasath2406?style=for-the-badge&logo=github&logoColor=white&labelColor=B71C1C&color=FFFFFF" alt="Followers" />
   </a>
   <a href="https://github.com/vishnuprasath2406?tab=repositories">
-    <img src="https://img.shields.io/github/stars/vishnuprasath2406?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a2e&color=F8BBD0" alt="Stars" />
+    <img src="https://img.shields.io/github/stars/vishnuprasath2406?style=for-the-badge&logo=github&logoColor=white&labelColor=B71C1C&color=FFFFFF" alt="Stars" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=vishnuprasath2406&style=for-the-badge&label=PROFILE+VIEWS&color=EF93C4&labelColor=1a1a2e" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=vishnuprasath2406&style=for-the-badge&label=PROFILE+VIEWS&color=FFFFFF&labelColor=B71C1C" alt="Profile Views" />
 </div>
 
 <br>
@@ -53,7 +53,7 @@
         📸 Outside code: <b>Cooking, Biking, Hiking &amp; Photography</b>
       </p>
       <p>
-        🌸 <i>"Quick learner, team player, always building."</i>
+        ❤️ <i>"Quick learner, team player, always building."</i>
       </p>
     </td>
     <td width="35%" align="center" valign="middle">
@@ -76,11 +76,11 @@
 <br>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/scikit--learn-FF69B4?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/YOLOv8-F8BBD0?style=for-the-badge&logoColor=black" alt="YOLOv8" />
-  <img src="https://img.shields.io/badge/NLP-EF93C4?style=for-the-badge&logoColor=white" alt="NLP" />
-  <img src="https://img.shields.io/badge/RAG-FF69B4?style=for-the-badge&logoColor=white" alt="RAG" />
-  <img src="https://img.shields.io/badge/Generative%20AI-F8BBD0?style=for-the-badge&logoColor=black" alt="Generative AI" />
+  <img src="https://img.shields.io/badge/scikit--learn-E53935?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/YOLOv8-FFFFFF?style=for-the-badge&logoColor=E53935&labelColor=E53935" alt="YOLOv8" />
+  <img src="https://img.shields.io/badge/NLP-B71C1C?style=for-the-badge&logoColor=white" alt="NLP" />
+  <img src="https://img.shields.io/badge/RAG-E53935?style=for-the-badge&logoColor=white" alt="RAG" />
+  <img src="https://img.shields.io/badge/Generative%20AI-FFFFFF?style=for-the-badge&logoColor=E53935&labelColor=E53935" alt="Generative AI" />
 </div>
 
 <br>
@@ -94,21 +94,21 @@
       <h3>📄 Resume Screener</h3>
       <p>NLP resume–job matching system using <b>TF-IDF</b> &amp; <b>cosine similarity</b>, deployed as a <b>Flask</b> app returning ranked results in under 3 seconds.</p>
       <a href="https://resume-screener-8lri.onrender.com/">
-        <img src="https://img.shields.io/badge/Live%20Demo-FF69B4?style=for-the-badge&logo=render&logoColor=white" alt="Resume Screener Demo" />
+        <img src="https://img.shields.io/badge/Live%20Demo-E53935?style=for-the-badge&logo=render&logoColor=white" alt="Resume Screener Demo" />
       </a>
     </td>
     <td width="33%" valign="top" align="center">
       <h3>🚗 TRACKNOVA</h3>
       <p>City-wide vehicle tracking &amp; traffic analytics platform (<b>SIH 2026</b>) using <b>YOLOv8</b> and <b>ANPR</b> with real-time dashboards.</p>
       <a href="https://vishnuprasath2406.github.io/Tracknova/">
-        <img src="https://img.shields.io/badge/Live%20Demo-F8BBD0?style=for-the-badge&logo=github&logoColor=black" alt="TRACKNOVA Demo" />
+        <img src="https://img.shields.io/badge/Live%20Demo-B71C1C?style=for-the-badge&logo=github&logoColor=white" alt="TRACKNOVA Demo" />
       </a>
     </td>
     <td width="33%" valign="top" align="center">
       <h3>🧩 RAG Chunker</h3>
       <p>RAG ingestion tool that splits PDFs into overlapping, page-tagged chunks with configurable size, a boundary timeline and <b>JSON export</b>.</p>
       <a href="https://vishnuprasath2406.github.io/RAG-CHUNKER/">
-        <img src="https://img.shields.io/badge/Live%20Demo-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="RAG Chunker Demo" />
+        <img src="https://img.shields.io/badge/Live%20Demo-E53935?style=for-the-badge&logo=github&logoColor=white" alt="RAG Chunker Demo" />
       </a>
     </td>
   </tr>
@@ -120,11 +120,11 @@
 <h2 align="center">🎓 Certifications 🎓</h2>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/IBM-Getting%20Started%20with%20AI-FF69B4?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM" />
-  <img src="https://img.shields.io/badge/AWS%20Academy-Cloud%20Foundations-F8BBD0?style=for-the-badge&logo=amazonaws&logoColor=black" alt="AWS Cloud Foundations" />
+  <img src="https://img.shields.io/badge/IBM-Getting%20Started%20with%20AI-E53935?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM" />
+  <img src="https://img.shields.io/badge/AWS%20Academy-Cloud%20Foundations-B71C1C?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Cloud Foundations" />
   <br>
-  <img src="https://img.shields.io/badge/AWS%20Academy-Generative%20AI%20Foundations-EF93C4?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS GenAI" />
-  <img src="https://img.shields.io/badge/Infosys%20Springboard-Machine%20Learning%20with%20Python-FF69B4?style=for-the-badge&logo=infosys&logoColor=white" alt="Infosys Springboard" />
+  <img src="https://img.shields.io/badge/AWS%20Academy-Generative%20AI%20Foundations-B71C1C?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS GenAI" />
+  <img src="https://img.shields.io/badge/Infosys%20Springboard-Machine%20Learning%20with%20Python-E53935?style=for-the-badge&logo=infosys&logoColor=white" alt="Infosys Springboard" />
 </div>
 
 <br>
@@ -133,13 +133,13 @@
 <h2 align="center">📊 GitHub Stats 📊</h2>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vishnuprasath2406&theme=transparent&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0&currStreakNum=FF69B4&sideLabels=F8BBD0&sideNums=FF69B4&dates=EF93C4&hide_border=true&background=00000000" alt="GitHub Streak" height="170" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vishnuprasath2406&theme=transparent&ring=E53935&fire=FF1744&currStreakLabel=FFFFFF&currStreakNum=E53935&sideLabels=FFFFFF&sideNums=E53935&dates=FFFFFF&hide_border=true&background=00000000" alt="GitHub Streak" height="170" />
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vishnuprasath2406&bg_color=00000000&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&area_color=FF69B4&title_color=FF69B4&hide_border=true&radius=10" alt="Activity Graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vishnuprasath2406&bg_color=00000000&color=FFFFFF&line=E53935&point=FFFFFF&area=true&area_color=E53935&title_color=E53935&hide_border=true&radius=10" alt="Activity Graph" width="100%" />
 </div>
 
 <br>
@@ -198,13 +198,13 @@
 
 <div align="center">
   <a href="https://www.linkedin.com/in/Vishnu2406">
-    <img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-E53935?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/vishnuprasath2406">
-    <img src="https://img.shields.io/badge/GitHub-F8BBD0?style=for-the-badge&logo=github&logoColor=black" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&logo=github&logoColor=E53935" alt="GitHub" />
   </a>
   <a href="mailto:vishnusuresh2406@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EF93C4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-B71C1C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
 
@@ -212,5 +212,5 @@
 
 <!-- ===================== FOOTER ===================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,18&height=140&section=footer&text=Thanks%20for%20visiting%20%F0%9F%8C%B8&fontSize=26&fontColor=ffffff&animation=twinkling&fontAlignY=70" width="100%" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=B71C1C&height=140&section=footer&text=Thanks%20for%20visiting%20%E2%9D%A4%EF%B8%8F&fontSize=26&fontColor=ffffff&animation=twinkling&fontAlignY=70" width="100%" alt="Footer" />
 </div>
