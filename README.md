@@ -1,16 +1,157 @@
-## Hi there 👋
+<!-- ===================== BANNER (Light / Dark) ===================== -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=220&section=header&text=&fontSize=0&animation=fadeIn">
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,18&height=220&section=header&text=&fontSize=0&animation=fadeIn">
+    <img alt="Banner" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,18&height=220&section=header&text=&fontSize=0&animation=fadeIn" width="100%">
+  </picture>
+</div>
+
+<!-- ===================== TITLE ===================== -->
+<h1 align="center">
+  Hey there, I'm <span style="color:#FF69B4;">VISHNU PRASATH S</span> 👋
+</h1>
+
+<!-- ===================== TYPING SVG ===================== -->
+<div align="center">
+  <a href="https://github.com/vishnuprasath2406">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+profile+%E2%9C%A8;[Your+Role+/+Title];Building+things+I+love+%F0%9F%92%BB;Always+learning%2C+always+growing+%F0%9F%8C%B8" alt="Typing SVG" />
+  </a>
+</div>
+
+<br>
+
+<!-- ===================== BADGES ===================== -->
+<div align="center">
+  <a href="https://github.com/vishnuprasath2406?tab=followers">
+    <img src="https://img.shields.io/github/followers/vishnuprasath2406?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a2e&color=FF69B4" alt="Followers" />
+  </a>
+  <a href="https://github.com/vishnuprasath2406?tab=repositories">
+    <img src="https://img.shields.io/github/stars/vishnuprasath2406?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a2e&color=F8BBD0" alt="Stars" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=vishnuprasath2406&style=for-the-badge&label=PROFILE+VIEWS&color=EF93C4&labelColor=1a1a2e" alt="Profile Views" />
+</div>
+
+<br>
+
+<!-- ===================== ABOUT ME ===================== -->
+<h2 align="center">✨ About Me ✨</h2>
+
+<table align="center" width="100%" border="0" cellspacing="0" cellpadding="10">
+  <tr>
+    <td width="65%" valign="middle">
+      <p>
+        👨‍💻 I'm <b>[VISHNU PRASATH S]</b>, a passionate <b>[YOUR ROLE / PROFESSION]</b> based in <b>[YOUR CITY, COUNTRY]</b>.
+      </p>
+      <p>
+        🔭 Currently working on <b>[CURRENT PROJECT]</b><br>
+        🌱 Currently learning <b>[TECH / SKILL]</b><br>
+        🤝 Open to collaborating on <b>[TOPIC / PROJECT TYPE]</b><br>
+        💬 Ask me about <b>[TOPIC 1, TOPIC 2, TOPIC 3]</b><br>
+        ⚡ Fun fact: <b>[YOUR FUN FACT]</b>
+      </p>
+      <p>
+        🌸 <i>"[YOUR FAVORITE QUOTE OR MOTTO]"</i>
+      </p>
+    </td>
+    <td width="35%" align="center" valign="middle">
+      <img src="https://via.placeholder.com/300x300.png?text=Your+Image+/+GIF" alt="About me image" width="100%" style="border-radius:20px;" />
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<!-- ===================== TECH STACK ===================== -->
+<h2 align="center">🛠️ Tech Stack 🛠️</h2>
+
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,python,java,cpp,git,github,mysql,mongodb,docker,linux,vscode,figma&perline=9&theme=dark" alt="Tech Stack" />
+  </a>
+</div>
+
+<br>
+
+<!-- ===================== GITHUB STATS ===================== -->
+<h2 align="center">📊 GitHub Stats 📊</h2>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vishnuprasath2406&theme=transparent&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0&currStreakNum=FF69B4&sideLabels=F8BBD0&sideNums=FF69B4&dates=EF93C4&hide_border=true&background=00000000" alt="GitHub Streak" height="170" />
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vishnuprasath2406&bg_color=00000000&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&area_color=FF69B4&title_color=FF69B4&hide_border=true&radius=10" alt="Activity Graph" width="100%" />
+</div>
+
+<br>
+
+<!-- ===================== CONTRIBUTION SNAKE ===================== -->
+<h2 align="center">🐍 Contribution Snake 🐍</h2>
 
 <!--
-**vishnuprasath2406/vishnuprasath2406** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  ⚙️ GITHUB ACTION SETUP (Contribution Snake)
+  1. Create the file: .github/workflows/snake.yml
+  2. Paste the workflow below:
 
-Here are some ideas to get you started:
+  name: Generate Snake
+  on:
+    schedule:
+      - cron: "0 0 * * *"
+    workflow_dispatch:
+    push:
+      branches:
+        - main
+  permissions:
+    contents: write
+  jobs:
+    generate:
+      runs-on: ubuntu-latest
+      steps:
+        - uses: Platane/snk/svg-only@v3
+          with:
+            github_user_name: vishnuprasath2406
+            outputs: |
+              dist/github-snake.svg
+              dist/github-snake-dark.svg?palette=github-dark
+        - uses: crazy-max/ghaction-github-pages@v3.1.0
+          with:
+            target_branch: output
+            build_dir: dist
+          env:
+            GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+  3. Go to Actions tab → run "Generate Snake" once.
+  4. The "output" branch will host the generated SVGs used below.
 -->
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vishnuprasath2406/vishnuprasath2406/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vishnuprasath2406/vishnuprasath2406/output/github-snake.svg">
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/vishnuprasath2406/vishnuprasath2406/output/github-snake.svg" width="100%">
+  </picture>
+</div>
+
+<br>
+
+<!-- ===================== CONNECT ===================== -->
+<h2 align="center">🌐 Let's Connect 🌐</h2>
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/vishnu2406/">
+    <img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:[Vishnusuresh2406@gmail.com]">
+    <img src="https://img.shields.io/badge/Email-EF93C4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</div>
+
+<br>
+
+<!-- ===================== FOOTER ===================== -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,18&height=140&section=footer&text=Thanks%20for%20visiting%20%F0%9F%8C%B8&fontSize=26&fontColor=ffffff&animation=twinkling&fontAlignY=70" width="100%" alt="Footer" />
+</div>
